@@ -15,7 +15,7 @@ Iterator.remove(); object may compromise integrity ;) to avoid it.
 
 `throw new UnsupportedOperationException();`
 
-they provide constant time access because the iterator moves and remember the last position otherwise List.get() must traversal the list any time for a given element.
+they provide constant time access because the iterator moves and remember the last position otherwise List.get() must traversal the list any time for a given element. For list implemented with arrays this isn't important, they have random access anyway.
 
 `for (int i = 0; i < items.size(); i++) {`
 
